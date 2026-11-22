@@ -1,0 +1,16 @@
+# 编译产物
+output/
+build/
+*.exe
+*.o
+
+# Cline 自己的缓存
+Cline/
+
+# 临时文件
+*.log
+*.tmp
+
+# 隐私红线
+.env
+*.key

@@ -1,0 +1,13 @@
+# 忽略编译生成的可执行文件
+*.exe
+*.o
+*.out
+
+# 忽略输出文件夹和压缩包
+output/
+*.zip
+*.7z
+*.rar
+
+# 忽略 VS Code 配置
+.vscode/
