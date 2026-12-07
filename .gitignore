@@ -11,3 +11,6 @@ output/
 
 # 忽略 VS Code 配置
 .vscode/
+
+#忽略此文件
+test.c
