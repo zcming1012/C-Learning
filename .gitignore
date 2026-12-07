@@ -14,3 +14,4 @@ output/
 
 #忽略此文件
 test.c
+.vscode/
